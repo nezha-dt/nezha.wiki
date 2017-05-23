@@ -11,9 +11,9 @@ The cycle for one testing session (one generation) for NEZHA is as follows:
     libraries you will want to process the above data in different ways. For
     instance, two SSL libraries might have different routines for certificate
     verification. The easiest way to invoke these libraries would be to
-    construct the appropriate driver (see writing your own drivers) for each
-    application you would like to test, then include diff.h in your main driver
-    (diff.cpp) and invoke the EXCERCISE() macro on each of your applications
+    construct the appropriate driver (see [Writing your own drivers](https://github.com/nezha-dt/nezha/wiki/Writing-your-own-drivers) for each
+    application you would like to test, then include [diff.h](https://github.com/nezha-dt/nezha/blob/master/examples/src/apps/xz/diff.h) in your main driver
+    similarly to the one of the [examples](https://github.com/nezha-dt/nezha/tree/master/examples/src/apps/xz), and invoke the EXCERCISE() macro on each of your applications
     inside LLVMFuzzerTestOneInput. That should be it!
 
  3. After each execution of LLVMTestOneInput, NEZHA will check if there is a
